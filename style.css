@@ -59,6 +59,35 @@ section:not(.hero) {
     margin: 0 8px;
   }
   .hero {
+    .menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffaf5;
+}
+.menu-table th,
+.menu-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd0c1;
+  text-align: left;
+}
+.menu-table th {
+  background: #41291e;
+  color: white;
+}
+.menu-table tr:nth-child(even) {
+  background: #f3e8db;
+}
+.menu-table td:last-child {
+  text-align: right;
+}
+#menuSearch {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #b89a80;
+  border-radius: 6px;
+  font-size: 16px;
+}
     padding: 50px 20px;
   }
 }
