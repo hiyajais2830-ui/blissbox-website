@@ -30,6 +30,8 @@
 
     <section id="menu">
       <h2>Our Tea Cakes</h2>
+      <label for="menuSearch">Find your favourite flavour</label>
+<input id="menuSearch" type="search" placeholder="Search tea cakes...">
       <table class="menu-table">
   <thead>
     <tr><th>Flavour</th><th>Price (₹)</th></tr>
@@ -68,5 +70,17 @@
       <a href="https://www.instagram.com/blissbox_bakes/">Find us on Instagram</a>
     </section>
   </main>
+  <script>
+  const search = document.getElementById("menuSearch");
+
+  search.addEventListener("input", function () {
+    const term = search.value.toLowerCase();
+    const rows = document.querySelectorAll(".menu-table tbody tr");
+
+    rows.forEach(function (row) {
+      row.hidden = !row.textContent.toLowerCase().includes(term);
+    });
+  });
+</script>
 </body>
 </html>
